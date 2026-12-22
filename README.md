@@ -112,4 +112,4 @@ Hermes Agent uses these spinners from this library:
 - Native SwiftUI loaders: MITNC-1.0
 - Browser tool: MITNC-1.0
 - React Bits: MIT + Commons Clause (see `external/react-bits/LICENSE.md`) — free for personal and commercial use, but components themselves may not be sold, sublicensed, or redistributed standalone
-- This collection: MITNC-1.0 (see `LICENSE`)
+- This collection: MITNC-1.0 (see `LICENSE.md`)
